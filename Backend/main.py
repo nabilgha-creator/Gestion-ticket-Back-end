@@ -1,6 +1,6 @@
 import uvicorn
 from fastapi import FastAPI
-import Script
+import Backend.Script as Script
 from pydantic import BaseModel
 from typing import List, Optional
 
